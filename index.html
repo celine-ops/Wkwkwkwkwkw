@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anti Perundungan</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            padding: 40px 30px;
+            text-align: center;
+        }
+        
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+        
+        header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        
+        .content {
+            padding: 40px 30px;
+        }
+        
+        .section {
+            margin-bottom: 40px;
+            padding: 30px;
+            background: #f8f9fa;
+            border-radius: 15px;
+            border-left: 5px solid #667eea;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .section:hover {
+            transform: translateX(10px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        
+        .section h2 {
+            color: #667eea;
+            margin-bottom: 20px;
+            font-size: 1.8em;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .section h2::before {
+            content: "🛡️";
+            font-size: 1.2em;
+        }
+        
+        .section:nth-child(2) h2::before {
+            content: "❤️";
+        }
+        
+        .section:nth-child(3) h2::before {
+            content: "💪";
+        }
+        
+        .section p {
+            color: #555;
+            margin-bottom: 15px;
+            font-size: 1.05em;
+        }
+        
+        .section ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        .section ul li {
+            padding: 12px 0;
+            color: #444;
+            position: relative;
+            padding-left: 30px;
+        }
+        
+        .section ul li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #667eea;
+            font-weight: bold;
+            font-size: 1.3em;
+        }
+        
+        .cta-box {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            margin-top: 40px;
+        }
+        
+        .cta-box h3 {
+            font-size: 1.8em;
+            margin-bottom: 15px;
+        }
+        
+        .cta-box p {
+            font-size: 1.1em;
+            margin-bottom: 0;
+        }
+        
+        footer {
+            background: #2d3748;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9em;
+        }
+        
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2em;
+            }
+            
+            .section {
+                padding: 20px;
+            }
+            
+            .section h2 {
+                font-size: 1.5em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌟 Stop Perundungan 🌟</h1>
+            <p>Bersama Ciptakan Lingkungan yang Aman dan Nyaman</p>
+        </header>
+        
+        <div class="content">
+            <div class="section">
+                <h2>Apa Itu Perundungan?</h2>
+                <p>Perundungan atau bullying adalah tindakan yang disengaja untuk menyakiti, mengintimidasi, atau membuat orang lain merasa tidak nyaman. Perundungan bisa terjadi dalam berbagai bentuk:</p>
+                <ul>
+                    <li>Perundungan fisik: memukul, mendorong, atau merusak barang orang lain</li>
+                    <li>Perundungan verbal: mengejek, menghina, atau mengancam</li>
+                    <li>Perundungan sosial: mengucilkan, menyebarkan rumor, atau mempermalukan</li>
+                    <li>Perundungan siber: intimidasi melalui media sosial, pesan, atau internet</li>
+                </ul>
+                <p><strong>Ingat:</strong> Tidak ada alasan yang membenarkan perundungan. Setiap orang berhak merasa aman dan dihormati!</p>
+            </div>
+            
+            <div class="section">
+                <h2>Dampak Perundungan</h2>
+                <p>Perundungan memiliki dampak serius yang dapat mempengaruhi kehidupan korban dalam jangka panjang:</p>
+                <ul>
+                    <li>Masalah kesehatan mental seperti depresi, kecemasan, dan trauma</li>
+                    <li>Penurunan prestasi akademik dan kehilangan motivasi belajar</li>
+                    <li>Menurunnya kepercayaan diri dan harga diri</li>
+                    <li>Kesulitan dalam membangun hubungan sosial</li>
+                    <li>Risiko menyakiti diri sendiri atau pikiran untuk bunuh diri</li>
+                </ul>
+                <p>Dampak ini tidak hanya dirasakan oleh korban, tetapi juga pelaku dan saksi perundungan.</p>
+            </div>
+            
+            <div class="section">
+                <h2>Apa yang Bisa Kita Lakukan?</h2>
+                <p><strong>Jika kamu menjadi korban:</strong></p>
+                <ul>
+                    <li>Jangan menyalahkan diri sendiri - ini bukan kesalahanmu</li>
+                    <li>Ceritakan kepada orang dewasa yang kamu percaya (orangtua, guru, konselor)</li>
+                    <li>Simpan bukti perundungan (screenshot, pesan, catatan)</li>
+                    <li>Jangan membalas dengan kekerasan - ini akan memperburuk situasi</li>
+                    <li>Cari dukungan dari teman atau komunitas yang peduli</li>
+                </ul>
+                
+                <p><strong>Jika kamu melihat perundungan:</strong></p>
+                <ul>
+                    <li>Jangan diam saja - laporkan kepada orang dewasa atau pihak berwenang</li>
+                    <li>Tunjukkan dukungan kepada korban dengan cara yang aman</li>
+                    <li>Jangan ikut-ikutan atau tertawa - ini membuat pelaku merasa didukung</li>
+                    <li>Ajak teman lain untuk bersama-sama menolak perundungan</li>
+                </ul>
+                
+                <p><strong>Mari bersama-sama:</strong></p>
+                <ul>
+                    <li>Perlakukan semua orang dengan hormat dan kebaikan</li>
+                    <li>Rangkul perbedaan dan rayakan keunikan setiap individu</li>
+                    <li>Jadilah teman yang peduli dan suportif</li>
+                    <li>Ciptakan budaya saling menghormati di lingkungan kita</li>
+                </ul>
+            </div>
+            
+            <div class="cta-box">
+                <h3>💙 Kamu Tidak Sendiri 💙</h3>
+                <p>Jika kamu atau seseorang yang kamu kenal mengalami perundungan, jangan ragu untuk mencari bantuan. Bicaralah dengan orang yang kamu percaya atau hubungi layanan bantuan profesional.</p>
+                <p style="margin-top: 15px; font-weight: bold;">Bersama kita bisa menghentikan perundungan!</p>
+            </div>
+        </div>
+        
+        <footer>
+            <p>© 2025 Kampanye Anti Perundungan | Mari Ciptakan Lingkungan yang Lebih Baik</p>
+        </footer>
+    </div>
+</body>
+</html>
